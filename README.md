@@ -47,4 +47,5 @@ The dataset covers national immunization estimates from 1980 to 2025 and was use
 ## Project Files
 - Power BI dashboard (.pbix)
 - Dashboard screenshot
+- Global_Immunization_Dashboard_Methodology.pdf – Project methodology, analytical questions and DAX documentation.
 
