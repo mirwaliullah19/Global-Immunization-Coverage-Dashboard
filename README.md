@@ -36,8 +36,13 @@ An interactive Power BI dashboard analyzing global immunization coverage across 
 ## Methodology and Limitations
 Coverage figures show the average across countries, with each country counted equally rather than based on its population. The dropout rate is estimated using national vaccination coverage data; it does not track individual children.
 
-## Data Source
-WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), 2025 Revision.
+Data Source
+
+Source: WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), 2025 Revision.
+
+Dataset file: wuenic2025rev_web-update.xlsx
+
+The dataset covers national immunization estimates from 1980 to 2025 and was used for the analysis and dashboard development.
 
 ## Project Files
 - Power BI dashboard (.pbix)
